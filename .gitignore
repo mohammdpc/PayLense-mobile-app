@@ -43,3 +43,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# API Constants
+lib/api/api_consts.dart
+.env
+
+# Widget Preview related
+.widget_preview/

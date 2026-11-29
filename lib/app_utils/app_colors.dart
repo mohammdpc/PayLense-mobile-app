@@ -1,51 +1,141 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
+abstract class Pallet {
+  Color get surfaces;
+  Color get background;
+  Color get onAction;
+  Color get action;
+  Color get mainText;
+  Color get disabled;
+  Color get error;
+  Color get alert;
+
+  Color get surfacesDark;
+  Color get backgroundDark;
+  Color get onActionDark;
+  Color get actionDark;
+  Color get mainTextDark;
+  Color get disabledDark;
+  Color get alertDark;
+}
+
+class Pallet0 extends Pallet {
+  @override
+  Color get surfaces => const Color(0xFF006273);
+  @override
+  Color get background => const Color(0xFF004B59);
+  @override
+  Color get onAction => const Color(0xFF0A1F24);
+  @override
+  Color get action => const Color(0xFF95FF00);
+  @override
+  Color get mainText => const Color(0xFFE8F4F2);
+  @override
+  Color get disabled => const Color(0xFF8D8D8D);
+  @override
+  Color get error => const Color(0xFFFF5A5F);
+  @override
+  Color get alert => const Color(0xFFFFB020);
+
+  @override
+  Color get surfacesDark => const Color(0xFF006273);
+  @override
+  Color get backgroundDark => const Color(0xFF004B59);
+  @override
+  Color get onActionDark => const Color(0xFF0A1F24);
+  @override
+  Color get actionDark => const Color(0xFF95FF00);
+  @override
+  Color get mainTextDark => const Color(0xFFE8F4F2);
+  @override
+  Color get disabledDark => const Color(0xFF8D8D8D);
+  @override
+  Color get alertDark => const Color(0xFFFFB020);
+}
+
+class Pallet1 extends Pallet {
+  @override
+  Color get surfaces => const Color(0xFFFFFFFF);
+  @override
+  Color get background => const Color(0xFFF7F9FC);
+  @override
+  Color get onAction => const Color(0xFF0E3875);
+  @override
+  Color get action => const Color(0xFF1F6FEB);
+  @override
+  Color get mainText => const Color(0xFF0F1A2B);
+  @override
+  Color get disabled => const Color(0xFF5B6B82);
+  @override
+  Color get error => const Color(0xFFFF5A5F);
+  @override
+  Color get alert => const Color(0xFFF5A623);
+
+  @override
+  Color get surfacesDark => const Color(0xFF141D2F);
+  @override
+  Color get backgroundDark => const Color(0xFF0B1220);
+  @override
+  Color get onActionDark => const Color(0xFF0A1F3C);
+  @override
+  Color get actionDark => const Color(0xFF4C8DFF);
+  @override
+  Color get mainTextDark => const Color(0xFFEAF0FA);
+  @override
+  Color get disabledDark => const Color(0xFF93A1B8);
+  @override
+  Color get alertDark => const Color(0xFFFFB84D);
+}
+
+class Pallet2 extends Pallet {
+  @override
+  Color get surfaces => const Color(0xFFFFFFFF);
+  @override
+  Color get background => const Color(0xFFF5FAF7);
+  @override
+  Color get onAction => const Color(0xFF062111);
+  @override
+  Color get action => const Color(0xFF12A150);
+  @override
+  Color get mainText => const Color(0xFF10231A);
+  @override
+  Color get disabled => const Color(0xFF587165);
+  @override
+  Color get error => const Color(0xFFFF5A5F);
+  @override
+  Color get alert => const Color(0xFFF2B01E);
+
+  @override
+  Color get surfacesDark => const Color(0xFF0D2A30);
+  @override
+  Color get backgroundDark => const Color(0xFF071E22);
+  @override
+  Color get onActionDark => const Color(0xFF0D383F);
+  @override
+  Color get actionDark => const Color(0xFFA3E635);
+  @override
+  Color get mainTextDark => const Color(0xFFE8F4F2);
+  @override
+  Color get disabledDark => const Color(0xFF8D8D8D);
+  @override
+  Color get alertDark => const Color(0xFFFFC445);
+}
 
 class AppColors {
-  // Brand & Primary Colors
-  static const Color primary = Color(0xFF6200EE);
-  static const Color primaryVariant = Color(0xFF3700B3);
-  static const Color secondary = Color(0xFF03DAC6);
-  static const Color secondaryVariant = Color(0xFF018786);
-  static const Color accent = Color(0xFFFFB703);
-
-  // Background & Surface Colors
-  static const Color background = Color(0xFFF8F9FA);
-  static const Color surface = Colors.white;
-  static const Color cardBackground = Colors.white;
-
-  // Semantic & Status Colors
-  static const Color success = Color(0xFF28A745);
-  static const Color warning = Color(0xFFFFC107);
-  static const Color info = Color(0xFF17A2B8);
-  static const Color error = Color(0xFFDC3545);
-
-  // Text & Content Colors
-  static const Color textPrimary = Color(0xFF212529);
-  static const Color textSecondary = Color(0xFF6C757D);
-  static const Color textHint = Color(0xFFADB5BD);
-  static const Color onPrimary = Colors.white;
-  static const Color onSecondary = Colors.black;
-  static const Color onBackground = Color(0xFF212529);
-  static const Color onSurface = Color(0xFF212529);
-  static const Color onError = Colors.white;
-
-  // UI Elements (Borders, Dividers, Shimmers)
-  static const Color divider = Color(0xFFDEE2E6);
-  static const Color border = Color(0xFFCED4DA);
-  static const Color shimmerBase = Color(0xFFE9ECEF);
-  static const Color shimmerHighlight = Color(0xFFF8F9FA);
-
-  // Greyscale Palette
-  static const Color white = Colors.white;
-  static const Color black = Colors.black;
-  static const Color grey50 = Color(0xFFFAFAFA);
-  static const Color grey100 = Color(0xFFF5F5F5);
-  static const Color grey200 = Color(0xFFEEEEEE);
-  static const Color grey300 = Color(0xFFE0E0E0);
-  static const Color grey400 = Color(0xFFBDBDBD);
-  static const Color grey500 = Color(0xFF9E9E9E);
-  static const Color grey600 = Color(0xFF757575);
-  static const Color grey700 = Color(0xFF616161);
-  static const Color grey800 = Color(0xFF424242);
-  static const Color grey900 = Color(0xFF212121);
+  static Pallet pallet = Pallet2();
+  static Color get surfaces => pallet.surfaces;
+  static Color get background => pallet.background;
+  static Color get onAction => pallet.onAction;
+  static Color get action => pallet.action;
+  static Color get mainText => pallet.mainText;
+  static Color get disabled => pallet.disabled;
+  static Color get error => pallet.error;
+  static Color get alert => pallet.alert;
+  static Color get surfacesDark => pallet.surfacesDark;
+  static Color get backgroundDark => pallet.backgroundDark;
+  static Color get onActionDark => pallet.onActionDark;
+  static Color get actionDark => pallet.actionDark;
+  static Color get mainTextDark => pallet.mainTextDark;
+  static Color get disabledDark => pallet.disabledDark;
+  static Color get alertDark => pallet.alertDark;
 }
